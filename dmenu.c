@@ -597,6 +597,13 @@ keypress(XKeyEvent *ev)
 			goto draw;
 		case XK_Return:
 		case XK_KP_Enter:
+			if (restrict_return) {
+				if (!sel || ev->state & (ShiftMask | ControlMask))
+					break;
+				puts(sel->text);
+				cleanup();
+				exit(0);
+			}
 			if (sel && issel(sel->id)) {
 				for (int i = 0;i < selidsize;i++)
 					if (selid[i] == sel->id)
@@ -1046,6 +1053,8 @@ main(int argc, char *argv[])
 			managed = 1;
 		} else if (!strcmp(argv[i], "-P"))   /* is the input a password */
 			passwd = 1;
+		else if (!strcmp(argv[i], "-r"))
+			restrict_return = 1;
 		else if (i + 1 == argc)
 			usage();
 		/* these options take one argument */
