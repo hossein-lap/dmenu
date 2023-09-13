@@ -24,6 +24,8 @@ dmenu \- dynamic menu
 .IR color ]
 .RB [ \-w
 .IR windowid ]
+.RB [ \-bw
+.IR pixel ]
 .P
 .BR dmenu_run " ..."
 .SH DESCRIPTION
@@ -91,6 +93,9 @@ prints version information to stdout, then exits.
 .TP
 .BI \-w " windowid"
 embed into windowid.
+.TP
+.BI \-bw " pixel"
+width of border to draw when dmenu is centered.
 .SH USAGE
 dmenu is completely controlled by the keyboard.  Items are selected using the
 arrow keys, page up, page down, home, and end.
