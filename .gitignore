@@ -1,0 +1,6 @@
+*.rej
+*.orig
+*.o
+config.h
+dmenu
+stest
