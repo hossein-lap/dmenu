@@ -272,7 +272,7 @@ drawmenu(void)
 	// drw_text(drw, x, 0, w, bh, lrpad / 2, fribidi_text, 0);
 	if (passwd) {
 	        censort = ecalloc(1, sizeof(text));
-		memset(censort, '.', strlen(text));
+		memset(censort, passchar, strlen(text));
 		drw_text(drw, x, 0, w, bh, lrpad / 2, censort, 0);
 		free(censort);
 	} else drw_text(drw, x, 0, w, bh, lrpad / 2, fribidi_text, 0);
@@ -1054,7 +1054,10 @@ main(int argc, char *argv[])
 		} else if (!strcmp(argv[i], "-P"))   /* is the input a password */
 			passwd = 1;
 		else if (!strcmp(argv[i], "-r"))
-			restrict_return = 1;
+			if (restrict_return == 0)
+				restrict_return = 1;
+			else
+				restrict_return = 0;
 		else if (i + 1 == argc)
 			usage();
 		/* these options take one argument */

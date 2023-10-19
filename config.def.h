@@ -1,24 +1,31 @@
 /* See LICENSE file for copyright and license details. */
 /* Default settings; can be overriden by command line. */
 
-static int topbar = 1;                      /* -b  option; if 0, dmenu appears at bottom     */
-static int fuzzy = 0;                      /* -F  option; if 0, dmenu doesn't use fuzzy matching     */
-static int centered = 0;                    /* -c option; centers dmenu on screen */
-static int min_width = 1000;                    /* minimum width when centered */
-static int restrict_return = 0;				/* -r option; if 1, disables shift-return and ctrl-return */
+static int topbar = 1;            /* -b  option; if 0, dmenu appears at bottom */
+static int fuzzy = 0;             /* -f  option; if 0, dmenu doesn't use fuzzy matching */
+static int centered = 0;          /* -c option; centers dmenu on screen */
+static int restrict_return = 0;   /* -r option; if 1, disables shift-return and ctrl-return */
+static int min_width = 1000;      /* minimum width when centered */
+static const char passchar = '*'; /* password character */
 /* -fn option overrides fonts[0]; default X11 font or font set */
 static const char *fonts[] = {
-	"monospace:size=10"
+	"Ubuntu Mono:size=12:antialias=true",
+	// "Fira Code:size=12:antialias=true",
+	"Sahel:size=12:antialias=true",
+	"FiraCode Nerd Font:pixelsize=12:antialias=true",
+	"Noto Color Emoji:pixelsize=15:antialias=true:autohint=true",
 };
 static const char *prompt      = NULL;      /* -p  option; prompt to the left of input field */
-static const char *colors[SchemeLast][2] = {
-	/*     fg         bg       */
-	[SchemeNorm] = { "#bbbbbb", "#222222" },
-	[SchemeSel] = { "#eeeeee", "#005577" },
-	[SchemeSelHighlight] = { "#ffc978", "#005577" },
-	[SchemeNormHighlight] = { "#ffc978", "#222222" },
-	[SchemeOut] = { "#000000", "#00ffff" },
-};
+#include "/home/hos/.cache/wal/colors-wal-dmenu.h"
+// #include "colors/default.h"
+// static const char *colors[SchemeLast][2] = {
+// 	/*     fg         bg       */
+// 	[SchemeNorm]          = { normal_fg,         normal_bg      },
+// 	[SchemeSel]           = { focus_fg,          focus_bg       },
+// 	[SchemeOut]           = { sel_fg,            sel_bg         },
+// 	[SchemeSelHighlight]  = { high_sel_fg,       high_sel_bg    },
+// 	[SchemeNormHighlight] = { high_normal_fg,    high_normal_bg },
+// };
 /* -l and -g options; controls number of lines and columns in grid if > 0 */
 static unsigned int lines      = 0;
 static unsigned int columns    = 0;

@@ -7,9 +7,11 @@ Requirements
 ------------
 In order to build dmenu you need the Xlib header files.
 
-### bidi patch:
+### patches:
 
-This patch requires `fribidi` header files.
++ `fribidi` header files.
+	+ Required by `bidi` patch
++ `xinerama` header files
 
 
 Installation
