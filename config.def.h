@@ -28,14 +28,7 @@ static const unsigned int alphas[][3]      = {
 };
 
 #include "colors/default.h" /* default colorscheme */
-// static const char *colors[SchemeLast][2] = {
-// 	/*     fg         bg       */
-// 	[SchemeNorm] = { "#bbbbbb", "#222222" },
-// 	[SchemeSel] = { "#eeeeee", "#005577" },
-// 	[SchemeSelHighlight] = { "#ffc978", "#005577" },
-// 	[SchemeNormHighlight] = { "#ffc978", "#222222" },
-// 	[SchemeOut] = { "#000000", "#00ffff" },
-// };
+
 /* -l and -g options; controls number of lines and columns in grid if > 0 */
 static unsigned int lines      = 0;
 static unsigned int columns    = 0;
