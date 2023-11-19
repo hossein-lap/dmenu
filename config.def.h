@@ -11,8 +11,8 @@ static const char passchar = '*'; /* password character */
 static const char *fonts[] = {
 	"Ubuntu Mono:size=12:antialias=true",
 	"Sahel:size=12:antialias=true",
-	"FiraCode Nerd Font:pixelsize=12:antialias=true",
-	"Noto Color Emoji:pixelsize=15:antialias=true:autohint=true",
+	"FiraCode Nerd Font:size=12:antialias=true",
+	"JoyPixels:size=12:antialias=true:autohint=true",
 };
 static const char *prompt      = NULL;      /* -p  option; prompt to the left of input field         */
 
