@@ -1079,7 +1079,7 @@ setup(void)
 static void
 usage(void)
 {
-	die("usage: dmenu [-bfivcP] [-l lines] [-p prompt] [-fn font] [-m monitor]\n"
+	die("usage: dmenu [-bfivcPF] [-l lines] [-p prompt] [-fn font] [-m monitor]\n"
 	    "             [-nb color] [-nf color] [-sb color] [-sf color] [-w windowid]\n"
 	    "             [-bw width] [-g grid]");
 }
