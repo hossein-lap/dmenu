@@ -1155,7 +1155,11 @@ main(int argc, char *argv[])
 		else if (!strcmp(argv[i], "-wm")) /* display as managed wm window */
 			managed = 1;
 		else if (!strcmp(argv[i], "-F"))   /* no fuzzy matching */
-			fuzzy = 0;
+			if (fuzzy == 0) {
+				fuzzy = 1;
+			} else {
+				fuzzy = 0;
+			}
 		else if (!strcmp(argv[i], "-c"))   /* centers dmenu on screen */
 			centered = 1;
 		else if (!strcmp(argv[i], "-i")) { /* case-insensitive item matching */
