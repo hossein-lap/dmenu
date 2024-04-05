@@ -12,7 +12,7 @@ static const char *fonts[] = {
 	"Ubuntu Mono:size=14:antialias=true",
 	"Sahel:size=12:antialias=true",
 	"UbuntuMono Nerd Font:size=12:antialias=true",
-	"JoyPixels:size=12:antialias=true:autohint=true",
+	"Noto Color Emoji:size=12:antialias=true:autohint=true",
 };
 static const char *prompt      = NULL;      /* -p  option; prompt to the left of input field         */
 
@@ -27,7 +27,7 @@ static const unsigned int alphas[][3]      = {
 	[SchemeNormHighlight] = { OPAQUE, baralpha, borderalpha },
 };
 
-#include "colors/default.h" /* default colorscheme */
+#include "colors/void.h" /* default colorscheme */
 
 /* -l and -g options; controls number of lines and columns in grid if > 0 */
 static unsigned int lines      = 0;
