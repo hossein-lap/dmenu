@@ -27,7 +27,7 @@ static const unsigned int alphas[][3]      = {
 	[SchemeNormHighlight] = { OPAQUE, baralpha, borderalpha },
 };
 
-#include "colors/void.h" /* default colorscheme */
+#include "colors/default.h" /* default colorscheme */
 
 /* -l and -g options; controls number of lines and columns in grid if > 0 */
 static unsigned int lines      = 0;
