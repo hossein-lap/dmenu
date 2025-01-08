@@ -4,3 +4,4 @@
 dmenu
 stest
 *.gz
+.session.vim
