@@ -6,15 +6,16 @@ static int fuzzy = 0;                      /* -F  option; if 0, dmenu uses fuzzy
 static int centered = 0;                   /* -c option; centers dmenu on screen                     */
 static int restrict_return = 0;            /* -r option; if 1, disables shift-return and ctrl-return */
 static int min_width = 800;                /* minimum width when centered                            */
-static const char passchar = '.'; /* password character */
+static const char passchar = ' ';          /* password character */
 /* -fn option overrides fonts[0]; default X11 font or font set */
 static const char *fonts[] = {
-	"Ubuntu Mono:size=14:antialias=true",
-	"Sahel:size=12:antialias=true",
-	"UbuntuMono Nerd Font:size=12:antialias=true",
-	"Noto Color Emoji:size=12:antialias=true:autohint=true",
+	"Monospace:size=12:antialias=true",
+	// "Ubuntu Mono:size=14:antialias=true",
+	// "Sahel:size=12:antialias=true",
+	// "UbuntuMono Nerd Font:size=12:antialias=true",
+	// "Noto Color Emoji:size=12:antialias=true:autohint=true",
 };
-static const char *prompt      = NULL;      /* -p  option; prompt to the left of input field         */
+static const char *prompt = NULL;      /* -p  option; prompt to the left of input field         */
 
 static const unsigned int baralpha = 0xff;
 static const unsigned int borderalpha = OPAQUE;
