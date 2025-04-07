@@ -1,7 +1,7 @@
 *.rej
 *.orig
 *.o
-config.h
+# config.h
 dmenu
 stest
 *.gz
