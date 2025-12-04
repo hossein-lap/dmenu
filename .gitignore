@@ -1,0 +1,7 @@
+*.rej
+*.orig
+*.o
+dmenu
+stest
+*.gz
+.session.vim
